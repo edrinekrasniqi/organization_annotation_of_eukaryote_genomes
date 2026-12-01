@@ -1,0 +1,7 @@
+# Ignore everything by default...
+/*
+# ...except these
+!.gitignore
+!scripts/
+!visualized_results/
+!README.md
