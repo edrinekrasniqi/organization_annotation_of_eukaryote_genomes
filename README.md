@@ -1,8 +1,8 @@
 # Genome annotation of *Arabidopsis thaliana* accession Est-0
 
-**Author:** [Edrine Krasniqi]
-**Course:** [Organization and Annotation of Euakryote Genomes], [The University of Bern]
-**Year:** 2026
+- **Author:** Edrine Krasniqi
+- **Course:** Organization and Annotation of Eukaryote Genomes, University of Bern
+- **Year:** 2026
 
 This is the pipeline used during the course practicals for annotating transposable elements (TEs) and genes in a genome assembly,
 followed by orthology and synteny comparisons with other accessions and TAIR10.
