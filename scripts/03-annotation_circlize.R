@@ -36,7 +36,7 @@ filter_superfamily <- function(gff_data, superfamily, custom_ideogram) {
 }
 
 pdf("02-TE_density.pdf", width = 10, height = 10)
-gaps <- c(rep(1, length(custom_ideogram$chr) - 1), 5) # Add a gap between scaffolds, more gap for the last scaffold
+gaps <- c(rep(1, length(custom_ideogram$chr) - 1), 5) 
 circos.par(start.degree = 90, gap.after = 1, track.margin = c(0, 0), gap.degree = gaps)
 
 circos.genomicInitialize(custom_ideogram)
